@@ -11,6 +11,6 @@ Scripts name and order execution are described as follows.
 | 4 | `load_cleaner.py`        | deprecated* | [This script has been substituted by ipynb file]
 | 5 | `generation_cleaner.py`  | complete    | Clean ENTSO generation datasets
 | 6 | `validation.py`          | complete    | Checks the single dataset validity for the next step
-| 7 | `build_dataset.py`       |  WIP        | Checks all dataset for merging
+| 7 | `build_dataset.py`       | complete    | Checks all dataset for merging and merge them
 
-> Note: deprecated Python scripts marked by (*) have been deprecated following to the decision of usnig GME sources for load and prices variables, due to the mosre complete and quality data.
+> Note: deprecated Python scripts marked by (*) have been deprecated following to the decision of usnig GME sources for load and prices variables, due to the more complete and quality data.
