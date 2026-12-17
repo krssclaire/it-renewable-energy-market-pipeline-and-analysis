@@ -1,13 +1,50 @@
-# eu-power-market-comparison
+<h1 align='center'>Renewable Generation and Spot Electricity Prices in Italy</h1>
+<h2 align='center'>An End-to-End Data Pipeline and Econometric Analysis</h2>
 
-Relationship between the electricity price and the renewable generation.  
-Italian case study and its bidding zones.
+## 1. Project overview
+This project investigates the relationship between renewable electricity generation and wholesale electricity prices in the Italian electricity market.  
+It includes the development of a Python-based data processing pipeline designed to collect, clean, transform, integrate and validate electricity market datasets from multiple sources.  
+The resulting datasets are used to perform exploratory data analysis and econometric modelling, examining the relationship between renewable generation, electricity prices and market conditions across different technologies and bidding zones.
 
-Notes:
-* ENTSO-E data is in real-time
-  Link: https://www.entsoe.eu/data/power-stats/ 
-* TERNA and GME Load definitions are different
-  Link: https://gme.mercatoelettrico.org/it-it/Home/Glossario
+## 2. Research context and objective
+_To what extent is renewable electricity generation associated with wholesale electricity prices in Italy, and how does this relationship vary across market periods, generation technologies and bidding zones?_  
+
+The empirical analysis is structured around three main research questions:  
+1. **Temporal stability**: Does the association between renewable generation and Italian wholesale electricity prices vary over time and across market conditions?
+2. **Hydropower generation from water reservoir**: Due the role of water storage, the opportunity cost of water and strategic generation decisions, does Hydropower generation from water reservoir plants exhibit a different price relationship from other renewable technologies?
+3. **Geographical heterogeneity**: Does the association between renewable generation and wholesale electricity prices vary across Italian bidding zones?
+
+## 3. Data sources
+| Source  | Dataset | Information | Time coverage | Granularity | Unit of measurment | Type of aquisition | 
+|---------|---------|-------------|---------------|-------------|--------------------|--------------------| 
+| [GME](https://www.mercatoelettrico.org/it-it/Home/Esiti/Elettricita/MGP/Esiti) | Electricity prices     | PUN and zonal prices  | 2015/01/01 - 2026/06/30 | 1 hr | €/MWh | Manual download of .xlsx file from portal |
+| GME | Electricity demand | National and zonal load | 2015/01/01 - 2026/06/30 | 1 hr | MW | Manual download of .xlsx file from portal |
+| [ENTSO-E](https://transparency.entsoe.eu/) | Electricity generation | Generation by technology and bidding zone                |  2015/01/01 - date of download | 1 hr/15 min | MW | API |
+| [TERNA](https://dati.terna.it/download-center#/generazione/generazione-attuale)   | Electricity generation | National generation by technology  (for data comparison) |  2021/01/01 - 2026/06/28 | 1 hr/15min  | GW | Manual download of .xlsx file from portal |
+
+## 4. Data engineering and pipeline
+[![Architecture diagram of krssclaire/it-renewable-energy-market-pipeline-and-analysis](https://gitdiagram.com/krssclaire/it-renewable-energy-market-pipeline-and-analysis/diagram.png)](https://gitdiagram.com/krssclaire/it-renewable-energy-market-pipeline-and-analysis?utm_source=readme&utm_medium=picture)
+
+<!--
+## 5. Repository structure
+```
+eu-power-market-comparison/
+├── README.md
+...
+```
+
+## 6. Data  processing and validation
+
+## 7. Analyticial methodology
+
+## 8. Technologies and tools
+
+## 9. Reproducitibility and usage 
+
+## 10. Limitationa and future improvements
+
+## 11. References and Acknowledgements
+
 
 ## Project Structure
 ```
@@ -203,3 +240,5 @@ eu-power-market-comparison/
 │
 └── README.md
 ```
+
+-->
