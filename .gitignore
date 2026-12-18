@@ -2,7 +2,20 @@
 .venv
 .env
 .vscode
-dataset/raw
-scripts/__pycache__
+#dataset
+__pycache__
+.ipynb_checkpoints/
 
 # temporary to ignore
+events-list.xlsx
+dataset/filled/long-zonal.csv
+notebooks/graphs-creator.ipynb
+notebooks/temporary-nb.ipynb
+notebooks/readme.md
+notebooks/02-1_zonal-comparison.ipynb
+notebooks/archived
+
+audits
+temporary-storer
+model_exports
+notebooks

@@ -25,14 +25,64 @@ The empirical analysis is structured around three main research questions:
 ## 4. Data engineering and pipeline
 [![Architecture diagram of krssclaire/it-renewable-energy-market-pipeline-and-analysis](https://gitdiagram.com/krssclaire/it-renewable-energy-market-pipeline-and-analysis/diagram.png)](https://gitdiagram.com/krssclaire/it-renewable-energy-market-pipeline-and-analysis?utm_source=readme&utm_medium=picture)
 
-<!--
 ## 5. Repository structure
 ```
-eu-power-market-comparison/
-├── README.md
-...
+it-renewable-energy-marekt-pipeline-and-analysis/
+│
+├── dataset/
+│   ├── clean/
+│   │   ├── generation/
+|   |   |     ├── IT_CALA-generation.csv
+|   |   |     └── ...
+│   │   ├── load/
+|   |   |     └── load-clean.csv
+│   │   ├── prices/
+|   |   |   ├── pun-index-clean.csv
+|   |   |   └── zonal-prices-clean.csv
+│   │   └── it_merged-dataset.csv
+|   | 
+│   ├── filled/
+│   │   ├── IT.csv
+│   │   ├── IT_CALA.csv
+│   │   └── ...
+│   │
+│   └── processed/
+│       ├── IT.csv
+│       ├── IT_CALA.csv
+│       └── ...
+│
+├── scripts/
+│   ├── __init__.py
+│   ├── build_dataset.py
+│   ├── cleaning_utils.py
+│   ├── config.py
+│   ├── download.py
+│   ├── generation_cleaner.py
+│   ├── validation.py
+│   └── readme.md
+│
+├── notebooks/
+│   ├── 00-0_data-cleaning-eda.ipynb
+│   ├── ...
+│   ├── 00-3_data-filler.ipynb
+│   ├── ...
+│   └── 01-1_italy-extended.ipynb
+│
+├── .gitignore
+├── requirements.txt
+├── validation-results.txt
+└── README.md
 ```
 
+| Directory | Description | 
+|-----------|-------------|
+| `dataset/clean` | Cleaned and standardized datasets |
+| `dataset/filled` | Datasets after missing data treatment |
+| `dataset/processed` | Final analytical datasets |
+| `notebooks` | Exploratory analysis and research workflow |
+| `scripts` | Reusable Python scripts for data processing and validation |
+
+<!--
 ## 6. Data  processing and validation
 
 ## 7. Analyticial methodology
